@@ -1,0 +1,430 @@
+/**
+ * Custom Deal Manager - Admin Styles
+ */
+
+
+/* Deal Preview */
+.cdm-deal-preview {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cdm-preview-box {
+    padding: 10px;
+}
+
+.cdm-preview-box h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    color: #23282d;
+}
+
+.cdm-preview-text {
+    line-height: 1.6;
+}
+
+/* Deal Column in Products List */
+.column-cdm_deals {
+    width: 15%;
+}
+
+/* Checkbox Styling - WordPress Style */
+.cdm-checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    margin: 3px 0;
+    position: relative;
+}
+
+.cdm-checkbox-item input[type="checkbox"] {
+    margin: 3px 8px 0 0;
+}
+
+.cdm-checkbox-label {
+    flex: 1;
+    line-height: 1.4;
+}
+
+/* WordPress-style Checkbox */
+.cdm-checkbox-item input[type="checkbox"] {
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    background: #fff;
+    clear: none;
+    cursor: pointer;
+    display: inline-block;
+    height: 16px;
+    line-height: 0;
+    margin: 0 4px 0 0;
+    outline: 0;
+    padding: 0 !important;
+    text-align: center;
+    vertical-align: middle;
+    width: 16px;
+    min-width: 16px;
+    -webkit-appearance: none;
+    box-shadow: 0 0 0 transparent;
+    transition: .05s border-color ease-in-out;
+}
+
+.cdm-checkbox-item input[type="checkbox"]:checked {
+    background: #2271b1;
+    border-color: #2271b1;
+}
+
+.cdm-checkbox-item input[type="checkbox"]:checked::before {
+    content: "\f147";
+    margin: -3px 0 0 -4px;
+    color: #fff;
+    float: left;
+    display: inline-block;
+    vertical-align: middle;
+    width: 16px;
+    font: normal 21px/1 dashicons;
+    speak: never;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.cdm-checkbox-item input[type="checkbox"]:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: 2px solid transparent;
+}
+
+.cdm-checkbox-item input[type="checkbox"]:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Bulk Edit Styles */
+.cdm-bulk-edit-deals,
+.cdm-quick-edit-deals {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.cdm-bulk-edit-deals h4,
+.cdm-quick-edit-deals h4 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    color: #23282d;
+    font-size: 14px;
+}
+
+.cdm-deal-actions {
+    margin-bottom: 15px;
+    padding: 8px;
+    background: #f0f0f0;
+    border-radius: 3px;
+}
+
+.cdm-section-title {
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #23282d;
+}
+
+.cdm-checklist {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 0;
+    background: #fff;
+    border-radius: 3px;
+}
+
+.cdm-checklist li {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #f0f0f0;
+    list-style: none;
+}
+
+.cdm-checklist li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.cdm-checklist .deal-type {
+    color: #777;
+    font-size: 0.9em;
+    margin: 2px 0;
+    display: block;
+}
+
+.cdm-checklist .deal-dates {
+    color: #888;
+    font-size: 0.85em;
+    font-style: italic;
+    margin-top: 2px;
+    display: block;
+}
+
+.cdm-checklist .cdm-priority {
+    color: #555;
+    font-size: 0.85em;
+    margin-left: 5px;
+    font-weight: normal;
+}
+
+.checkbox-title {
+    font-weight: 600;
+    margin-left: 8px;
+    color: #23282d;
+}
+
+/* Deal Status Badges */
+.cdm-deal-badge {
+    display: block;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: #fff;
+    background: #2271b1;
+}
+
+.cdm-deal-badge.bxgy {
+    background: #7b3df4;
+}
+
+.cdm-deal-badge.bundle {
+    background: #f43d81;
+}
+
+.cdm-deal-badge.percentage {
+    background: #3df479;
+    color: #333;
+}
+
+.cdm-deal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cdm-deal-title {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.cdm-deal-priority {
+    font-size: 11px;
+    font-weight: normal;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 1px 6px;
+    border-radius: 10px;
+}
+
+.cdm-deal-detail {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.cdm-deal-dates {
+    font-size: 11px;
+    opacity: 0.9;
+    font-style: italic;
+    margin-top: 3px;
+}
+
+.cdm-no-deals {
+    color: #888;
+    font-style: italic;
+}
+
+/* Quick Edit Deal Content */
+#cdm-bulk-edit {
+    margin-top: 10px;
+}
+
+/* Fix for bulk edit panel */
+.wp-list-table .cdm-bulk-edit {
+    display: none;
+}
+
+/* Deal Badge Admin Preview */
+.cdm-admin-deal-badge {
+    display: inline-block;
+    background: #0073aa;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.cdm-admin-deal-badge.bxgy {
+    background: #7b3df4;
+}
+
+.cdm-admin-deal-badge.bundle {
+    background: #f43d81;
+}
+
+.cdm-admin-deal-badge.percentage {
+    background: #3df479;
+    color: #333;
+}
+
+/* Metabox Styles */
+.cdm-metabox-container {
+    padding: 12px;
+}
+
+.cdm-metabox-container .form-field {
+    margin-bottom: 15px;
+}
+
+.cdm-metabox-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.cdm-metabox-container input[type="text"],
+.cdm-metabox-container select {
+    width: 100%;
+}
+
+.cdm-status-active {
+    color: #46b450;
+}
+
+.cdm-status-inactive,
+.cdm-status-expired {
+    color: #dc3232;
+}
+
+.cdm-status-scheduled {
+    color: #ffb900;
+}
+
+.acf-field-deal-type .select2-container {
+    width: 100% !important;
+}
+
+@media screen and (max-width: 782px) {
+    .cdm-bulk-edit-deals,
+    .cdm-quick-edit-deals {
+        padding: 10px;
+    }
+    
+    .cdm-checklist {
+        max-height: 150px;
+    }
+    
+    .cdm-checkbox-item {
+        margin: 5px 0;
+    }
+}
+
+.cdm-checklist li label {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 3px;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+
+.cdm-checklist li label:hover {
+    background: #f0f7fb;
+}
+
+.cdm-checklist li input[type="checkbox"]:checked + .cdm-checkbox-label {
+    font-weight: 600;
+}
+
+.cdm-checklist li label[data-type="bxgy"]:hover {
+    background: rgba(123, 61, 244, 0.1);
+}
+
+.cdm-checklist li label[data-type="bundle"]:hover {
+    background: rgba(244, 61, 129, 0.1);
+}
+
+.cdm-checklist li label[data-type="percentage"]:hover {
+    background: rgba(61, 244, 121, 0.1);
+}
+
+/* Add RTL support styles at the end of the file */
+
+/* RTL language support */
+html[dir="rtl"] .cdm-rtl-align,
+html[dir="rtl"] .cdm-section-title,
+html[dir="rtl"] .cdm-checkbox-label,
+html[dir="rtl"] .cdm-checkbox-item,
+html[dir="rtl"] .cdm-deal-badge,
+html[dir="rtl"] .cdm-deal-header,
+html[dir="rtl"] .cdm-deal-detail,
+html[dir="rtl"] .cdm-deal-dates {
+    text-align: right;
+}
+
+html[dir="rtl"] .cdm-checkbox-item input[type="checkbox"] {
+    margin-left: 8px;
+    margin-right: 0;
+}
+
+/* Force vertical layout in RTL for deal actions */
+html[dir="rtl"] .cdm-deal-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: right;
+    padding: 10px !important;
+}
+
+html[dir="rtl"] .cdm-clear-deals,
+html[dir="rtl"] .cdm-apply-deals {
+    display: block !important;
+    width: 100% !important;
+    text-align: right;
+}
+
+html[dir="rtl"] .cdm-clear-deals {
+    margin-bottom: 12px !important;
+    padding-bottom: 8px !important;
+    border-bottom: 1px solid #e5e5e5 !important;
+}
+
+html[dir="rtl"] .cdm-apply-deals {
+    margin-top: 8px !important;
+    padding-top: 8px !important;
+}
+
+html[dir="rtl"] .cdm-deal-actions label.cdm-checkbox-item {
+    display: block !important;
+    margin-bottom: 10px !important;
+    width: 100% !important;
+}
+
+html[dir="rtl"] .cdm-deal-actions .cdm-section-title {
+    margin-right: 0 !important;
+    padding-right: 0 !important;
+    margin-top: 5px !important;
+    display: block !important;
+    clear: both !important;
+} 
+.cdm-discount-head,
+.cdm-discount-cell{min-width:90px;text-align:right}
+body.rtl .cdm-discount-head,
+body.rtl .cdm-discount-cell{text-align:left}

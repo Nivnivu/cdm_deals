@@ -1,0 +1,245 @@
+# Copyright (C) 2023 IceTPS - Apps4All
+# This file is distributed under the same license as the Custom Deal Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Deal Manager 1.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/custom-deal-manager\n"
+"Last-Translator: \n"
+"Language-Team: Hebrew\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-11-20T12:00:00+00:00\n"
+"PO-Revision-Date: 2023-11-20 12:00+0200\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Domain: cdm\n"
+"Language: he_IL\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n==2 ? 1 : n>10 && n%10==0 ? 2 : 3);\n"
+
+#. Plugin Name of the plugin
+msgid "Custom Deal Manager"
+msgstr "מנהל מבצעים מותאם אישית"
+
+#. Description of the plugin
+msgid "Advanced deal management system for WooCommerce"
+msgstr "מערכת ניהול מבצעים מתקדמת עבור WooCommerce"
+
+#: includes/class-cdm-admin.php:75
+msgid "Deals"
+msgstr "מבצעים"
+
+#: includes/class-cdm-admin.php:104
+msgid "Buy %d Get %d"
+msgstr "קנה %d קבל %d"
+
+#: includes/class-cdm-admin.php:109
+msgid "%d%% off for %d-%d items"
+msgstr "%d%% הנחה עבור %d-%d פריטים"
+
+#: includes/class-cdm-admin.php:111
+msgid "%d%% off for %d+ items"
+msgstr "%d%% הנחה עבור %d+ פריטים"
+
+#: includes/class-cdm-admin.php:115
+msgid "%d%% discount"
+msgstr "%d%% הנחה"
+
+#: includes/class-cdm-admin.php:123
+msgid "Valid: %s - %s"
+msgstr "תקף: %s - %s"
+
+#: includes/class-cdm-admin.php:127
+msgid "Valid from: %s"
+msgstr "תקף מ: %s"
+
+#: includes/class-cdm-admin.php:131
+msgid "Valid until: %s"
+msgstr "תקף עד: %s"
+
+#: includes/class-cdm-admin.php:145
+msgid "No deals"
+msgstr "אין מבצעים"
+
+#: includes/class-cdm-admin.php:199 includes/acf-config/deals-fields.php
+msgid "Deal Settings"
+msgstr "הגדרות מבצע"
+
+#: includes/class-cdm-admin.php:239
+msgid "Clear All Deals"
+msgstr "נקה את כל המבצעים"
+
+#: includes/class-cdm-admin.php:244
+msgid "Apply Deals:"
+msgstr "החל מבצעים:"
+
+#: includes/class-cdm-admin.php:273 includes/acf-config/deals-fields.php
+msgid "Buy X Get Y"
+msgstr "קנה X קבל Y"
+
+#: includes/class-cdm-admin.php:282
+msgid "Bundle"
+msgstr "חבילה"
+
+#: includes/class-cdm-admin.php:288
+msgid "Percentage"
+msgstr "אחוז"
+
+#: includes/class-cdm-admin.php:295
+msgid "Priority: %d"
+msgstr "עדיפות: %d"
+
+#: includes/class-cdm-admin.php:302
+msgid "No deals available"
+msgstr "אין מבצעים זמינים"
+
+#: includes/class-cdm-admin.php:351 includes/acf-config/deals-fields.php
+msgid "Deal Type"
+msgstr "סוג מבצע"
+
+#: includes/class-cdm-admin.php:362
+msgid "Start Date"
+msgstr "תאריך התחלה"
+
+#: includes/class-cdm-admin.php:366
+msgid "End Date"
+msgstr "תאריך סיום"
+
+#: includes/class-cdm-admin.php:373
+msgid "Priority (1-10)"
+msgstr "עדיפות (1-10)"
+
+#: includes/class-cdm-admin.php:380
+msgid "Discount Value"
+msgstr "ערך הנחה"
+
+#: includes/class-cdm-admin.php:389
+msgid "Buy Quantity"
+msgstr "כמות קנייה"
+
+#: includes/class-cdm-admin.php:393
+msgid "Get Quantity"
+msgstr "כמות קבלה"
+
+#: includes/class-cdm-admin.php:400
+msgid "Bundle Discount"
+msgstr "הנחת חבילה"
+
+#: includes/class-cdm-admin.php:405
+msgid "Min Products"
+msgstr "מינימום מוצרים"
+
+#: includes/class-cdm-admin.php:409
+msgid "Max Products (0 = unlimited)"
+msgstr "מקסימום מוצרים (0 = ללא הגבלה)"
+
+#: includes/class-cdm-post-types.php:12
+msgid "Deal"
+msgstr "מבצע"
+
+#: includes/class-cdm-post-types.php:13
+msgid "Add New Deal"
+msgstr "הוסף מבצע חדש"
+
+#: includes/class-cdm-post-types.php:14
+msgid "Edit Deal"
+msgstr "ערוך מבצע"
+
+#: includes/class-cdm-post-types.php:15
+msgid "All Deals"
+msgstr "כל המבצעים"
+
+#: includes/class-cdm-admin.php:translate_deals_admin_columns
+msgid "Title"
+msgstr "כותרת"
+
+#: includes/class-cdm-admin.php:translate_deals_admin_columns
+msgid "Date"
+msgstr "תאריך"
+
+#: includes/class-cdm-admin.php:translate_deals_admin_columns
+msgid "Valid Period"
+msgstr "תקופת תוקף"
+
+#: includes/class-cdm-admin.php:translate_deals_admin_columns
+msgid "Discount"
+msgstr "הנחה"
+
+#: includes/class-cdm-admin.php:translate_deals_admin_columns
+msgid "Products"
+msgstr "מוצרים"
+
+#: includes/acf-config/deals-fields.php
+msgid "Deal Priority"
+msgstr "עדיפות מבצע"
+
+#: includes/acf-config/deals-fields.php
+msgid "Set priority from 1-10. Higher values (10) take precedence when multiple deals apply."
+msgstr "קבע עדיפות מ-1 עד 10. ערכים גבוהים יותר (10) מקבלים קדימות כאשר מספר מבצעים חלים."
+
+#: includes/acf-config/deals-fields.php
+msgid "Deal Validity Period"
+msgstr "תקופת תוקף המבצע"
+
+#: includes/acf-config/deals-fields.php
+msgid "Set the time period during which this deal is active."
+msgstr "הגדר את פרק הזמן שבו המבצע הזה פעיל."
+
+#: includes/acf-config/deals-fields.php
+msgid "Select the type of deal to create"
+msgstr "בחר את סוג המבצע ליצירה"
+
+#: includes/acf-config/deals-fields.php
+msgid "Percentage Discount"
+msgstr "הנחת אחוזים"
+
+#: includes/acf-config/deals-fields.php
+msgid "Number of items customer must buy"
+msgstr "מספר הפריטים שהלקוח חייב לקנות"
+
+#: includes/acf-config/deals-fields.php
+msgid "Number of items customer receives at discounted price"
+msgstr "מספר הפריטים שהלקוח מקבל במחיר מוזל"
+
+#: includes/acf-config/deals-fields.php
+msgid "Percentage discount when buying a bundle"
+msgstr "הנחת אחוזים בקניית חבילה"
+
+#: includes/acf-config/deals-fields.php
+msgid "Minimum number of items to qualify for bundle discount"
+msgstr "מספר מינימלי של פריטים לקבלת הנחת חבילה"
+
+#: includes/acf-config/deals-fields.php
+msgid "Maximum number of items for bundle discount (0 = unlimited)"
+msgstr "מספר מקסימלי של פריטים עבור הנחת חבילה (0 = ללא הגבלה)"
+
+#: includes/acf-config/deals-fields.php
+msgid "Percentage discount to apply"
+msgstr "אחוז הנחה להחלה"
+
+#: includes/acf-config/deals-fields.php
+msgid "Settings for configuring deals and promotions"
+msgstr "הגדרות לקביעת מבצעים והנחות"
+
+#: includes/acf-config/deals-fields.php
+msgid "Applicable Products"
+msgstr "מוצרים רלוונטיים"
+
+#: includes/acf-config/deals-fields.php
+msgid "Select which products this deal should apply to (optional)."
+msgstr "בחר לאילו מוצרים המבצע הזה יחול (אופציונלי)."
+
+#: includes/acf-config/deals-fields.php
+msgid "Applicable Categories"
+msgstr "קטגוריות רלוונטיות"
+
+#: includes/acf-config/deals-fields.php
+msgid "Select which product categories this deal should apply to (optional)."
+msgstr "בחר לאילו קטגוריות מוצרים המבצע הזה יחול (אופציונלי)."
+
+#: includes/class-cdm-admin.php:303
+msgid "Clear All Deals for selected products"
+msgstr ""
+
+#: includes/class-cdm-admin.php:307
+msgid "Apply Deals to selected products"
+msgstr "" 

@@ -1,0 +1,144 @@
+/**
+ * Custom Deal Manager - Deal Admin Styles
+ */
+
+/* Quick Edit fields styling */
+.inline-edit-col .cdm-bxgy-fields,
+.inline-edit-col .cdm-bundle-fields,
+.inline-edit-col .cdm-percentage-field {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.inline-edit-col .cdm-bxgy-fields label,
+.inline-edit-col .cdm-bundle-fields label,
+.inline-edit-col .date-fields label {
+    display: inline-block;
+    margin-right: 15px;
+    margin-bottom: 8px;
+}
+
+.inline-edit-col h4 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+    color: #23282d;
+    font-weight: 600;
+}
+
+.inline-edit-col .date-fields {
+    margin: 12px 0;
+    padding: 12px 0;
+    border-top: 1px solid #f0f0f0;
+    border-bottom: 1px solid #f0f0f0;
+    background: rgba(0,0,0,0.02);
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.inline-edit-col .date-fields input[type="date"] {
+    width: 140px;
+    height: 28px;
+    padding: 0 8px;
+}
+
+.inline-edit-col .suffix {
+    margin-left: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Enhanced input styling */
+.inline-edit-col input[type="number"] {
+    width: 80px;
+    height: 28px;
+    padding: 0 8px;
+}
+
+/* Deal type column styles */
+.column-deal_type {
+    width: 15%;
+}
+
+.column-discount {
+    width: 15%;
+}
+
+.column-validity {
+    width: 18%;
+}
+
+.column-products {
+    width: 10%;
+    text-align: center;
+}
+
+/* Style admin columns */
+.widefat .column-deal_type,
+.widefat .column-discount,
+.widefat .column-validity,
+.widefat .column-products {
+    vertical-align: middle;
+}
+
+/* Highlight active deals */
+.post-type-cdm_deal .widefat tr.active-deal {
+    background-color: #f0f9e8;
+}
+
+/* Fix for bulk edit panel */
+.wp-list-table .cdm-bulk-edit {
+    display: none;
+}
+
+/* Improved styling for quick edit panel */
+.quick-edit-row .inline-edit-col-right fieldset {
+    margin-bottom: 12px;
+}
+
+/* Table header styling */
+.wp-list-table th.column-deal_type,
+.wp-list-table th.column-discount,
+.wp-list-table th.column-validity,
+.wp-list-table th.column-products {
+    font-weight: 600;
+}
+
+/* Quick edit interface */
+.cdm-quick-edit-deals {
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+/* Deal badges in admin */
+.cdm-deal-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    color: #fff;
+    background: #2271b1;
+    margin-right: 5px;
+}
+
+.column-cdm_deals .cdm-deal-badge {
+    margin-bottom: 5px;
+}
+
+/* Responsive fixes */
+@media screen and (max-width: 782px) {
+    .inline-edit-col .cdm-bxgy-fields,
+    .inline-edit-col .cdm-bundle-fields,
+    .inline-edit-col .cdm-percentage-field,
+    .inline-edit-col .date-fields {
+        padding: 8px 0;
+    }
+    
+    .inline-edit-col input[type="number"],
+    .inline-edit-col .date-fields input[type="date"] {
+        height: 40px;
+    }
+} 

@@ -1,0 +1,147 @@
+# Copyright (C) 2023 IceTepS - Apps4All
+# This file is distributed under the same license as the Custom Deal Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Deal Manager 1.5.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/custom-deal-manager\n"
+"Last-Translator: ice teps <dev@iceteps.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-11-20T12:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: cdm\n"
+
+#. Plugin Name of the plugin
+msgid "Custom Deal Manager"
+msgstr "מנהל מבצעים מותאם אישית"
+
+#. Description of the plugin
+msgid "Advanced deal management system for WooCommerce"
+msgstr "מערכת מתקדמת לניהול מבצעים עבור WooCommerce"
+
+#: includes/class-cdm-admin.php:75
+msgid "Deals"
+msgstr "מבצעים"
+
+#: includes/class-cdm-admin.php:104
+msgid "Buy %d Get %d"
+msgstr "קנה %d קבל %d"
+
+#: includes/class-cdm-admin.php:109
+msgid "%d%% off for %d-%d items"
+msgstr "%d%% הנחה עבור %d-%d פריטים"
+
+#: includes/class-cdm-admin.php:111
+msgid "%d%% off for %d+ items"
+msgstr "%d%% הנחה עבור %d פריטים ומעלה"
+
+#: includes/class-cdm-admin.php:115
+msgid "%d%% discount"
+msgstr "%d%% הנחה"
+
+#: includes/class-cdm-admin.php:123
+msgid "Valid: %s - %s"
+msgstr "בתוקף: %s - %s"
+
+#: includes/class-cdm-admin.php:127
+msgid "Valid from: %s"
+msgstr "בתוקף מתאריך: %s"
+
+#: includes/class-cdm-admin.php:131
+msgid "Valid until: %s"
+msgstr "בתוקף עד: %s"
+
+#: includes/class-cdm-admin.php:145
+msgid "No deals"
+msgstr "אין מבצעים"
+
+#: includes/class-cdm-admin.php:199
+msgid "Deal Settings"
+msgstr "הגדרות מבצע"
+
+#: includes/class-cdm-admin.php:239
+msgid "Clear All Deals"
+msgstr "נקה את כל המבצעים"
+
+#: includes/class-cdm-admin.php:244
+msgid "Apply Deals:"
+msgstr "החל מבצעים:"
+
+#: includes/class-cdm-admin.php:273
+msgid "Buy X Get Y"
+msgstr "קנה X קבל Y"
+
+#: includes/class-cdm-admin.php:282
+msgid "Bundle"
+msgstr "מארז מבצע"
+
+#: includes/class-cdm-admin.php:288
+msgid "Percentage"
+msgstr "אחוז הנחה"
+
+#: includes/class-cdm-admin.php:295
+msgid "Priority: %d"
+msgstr "עדיפות: %d"
+
+#: includes/class-cdm-admin.php:302
+msgid "No deals available"
+msgstr "אין מבצעים זמינים"
+
+#: includes/class-cdm-admin.php:351
+msgid "Deal Type"
+msgstr "סוג המבצע"
+
+#: includes/class-cdm-admin.php:362
+msgid "Start Date"
+msgstr "תאריך התחלה"
+
+#: includes/class-cdm-admin.php:366
+msgid "End Date"
+msgstr "תאריך סיום"
+
+#: includes/class-cdm-admin.php:373
+msgid "Priority (1-10)"
+msgstr "עדיפות (1-10)"
+
+#: includes/class-cdm-admin.php:380
+msgid "Discount Value"
+msgstr "ערך ההנחה"
+
+#: includes/class-cdm-admin.php:389
+msgid "Buy Quantity"
+msgstr "כמות לקנייה"
+
+#: includes/class-cdm-admin.php:393
+msgid "Get Quantity"
+msgstr "כמות לקבלה"
+
+#: includes/class-cdm-admin.php:400
+msgid "Bundle Discount"
+msgstr "הנחת מארז"
+
+#: includes/class-cdm-admin.php:405
+msgid "Min Products"
+msgstr "מינימום מוצרים"
+
+#: includes/class-cdm-admin.php:409
+msgid "Max Products (0 = unlimited)"
+msgstr "מקסימום מוצרים (0 = ללא הגבלה)"
+
+#: includes/class-cdm-post-types.php:12
+msgid "Deal"
+msgstr "מבצע"
+
+#: includes/class-cdm-post-types.php:13
+msgid "Add New Deal"
+msgstr "הוסף מבצע חדש"
+
+#: includes/class-cdm-post-types.php:14
+msgid "Edit Deal"
+msgstr "ערוך מבצע"
+
+#: includes/class-cdm-post-types.php:15
+msgid "All Deals"
+msgstr "כל המבצעים"

@@ -1,0 +1,129 @@
+/**
+ * Custom Deal Manager - Front-end Styles
+ */
+
+/* Deal Badges */
+.cdm-deal-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e53935;
+    color: white;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.cdm-bxgy-badge {
+    background: #7b3df4;
+}
+
+.cdm-bundle-badge {
+    background: #f43d81;
+}
+
+.cdm-percentage-badge {
+    background: #3df479;
+    color: #333;
+}
+
+/* Deal Info on Single Product */
+.cdm-deal-info {
+    margin: 15px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cdm-deal-info h4 {
+    margin-top: 0;
+    color: #333;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.cdm-deal-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cdm-deal-info li {
+    margin-bottom: 8px;
+}
+
+.cdm-deal-info .deal-savings {
+    font-weight: bold;
+    color: #e53935;
+}
+
+/* Cart Deal Info */
+.cdm-cart-deals {
+    margin: 15px 0;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px 15px;
+}
+
+.cdm-cart-deals h4 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.cdm-cart-deal-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.cdm-cart-deal-item:last-child {
+    border-bottom: none;
+}
+
+.cdm-cart-deal-item .deal-title {
+    flex: 1;
+}
+
+.cdm-cart-deal-item .deal-discount {
+    font-weight: bold;
+    color: #e53935;
+}
+
+/* Countdown Timer */
+.cdm-deal-countdown {
+    margin-top: 10px;
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.cdm-deal-countdown span {
+    display: inline-block;
+    margin: 0 3px;
+    padding: 5px 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .cdm-deal-badge {
+        font-size: 10px;
+        padding: 3px 8px;
+    }
+    
+    .cdm-deal-info {
+        padding: 10px;
+    }
+} 
